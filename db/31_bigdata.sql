@@ -38,3 +38,5 @@ CROSS JOIN LATERAL (
     )
     LIMIT 1
 ) AS r;
+
+VACUUM ANALYZE orders;
